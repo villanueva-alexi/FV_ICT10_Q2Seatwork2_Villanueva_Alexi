@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Student Grade Calculator</title>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+        
+            body {
+                font-family: 'Montserrat', sans-serif;
+                background-color: #f4f4f4;
+                margin: 0;
+                padding: 20px;
+                background-color: rgba(37, 204, 196, 0.314);
+                background-image: url(https://img.freepik.com/free-vector/blank-white-notepaper-design-vector_53876-161343.jpg?t=st=1737375810~exp=1737379410~hmac=5e36af2001078ae7e408c3fd4a6940e38d1f20b5a8cb201eda545a8147b1ad71&w=1480);
+	            background-attachment: fixed;
+	            background-repeat: no-repeat;
+	            background-size: cover;
+            }
+            .container {
+                max-width: 600px;
+                margin: auto;
+                background: white;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+            h1 {
+                text-align: center;
+                color: #333;
+            }
+            input[type="text"] {
+                width: calc(100% - 22px);
+                padding: 10px;
+                margin: 10px 0;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+            button {
+                width: 50%;
+                padding: 10px;
+                background-color: #de7c20;
+                color: white;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 16px;
+                font-family: 'Montserrat', sans-serif;
+            }
+            button:hover {
+                transition: background-color 0.1s ease;
+                background-color: #4db6a4;
+            }
+            .names input {
+                width: calc(50% - 12px);
+                display: inline-block;
+            }
+            .calcu_button, .reset_btn {
+                text-align: center;
+            }
+            h4 {
+                background-color: #f2b872;
+                padding: 15px;
+                border-radius: 6px;
+                margin-top: 15px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Student Grade Calculator</h1>
+            <br>
+            <div class="names">
+                <input type="text" id="first_name" placeholder="First Name"/>
+                <input type="text" id="last_name" placeholder="Last Name"/>
+            </div>
+            <br>
+            <h4>Science</h4>
+                <input type="text" id="science" placeholder="Enter a number"/>
+            <br>
+            <h4>Math</h4>
+                <input type="text" id="math" placeholder="Enter a number"/>
+            <br>
+            <h4>English</h4>
+                <input type="text" id="english" placeholder="Enter a number"/>
+            <br>
+            <h4>Filipino</h4>
+                <input type="text" id="filipino" placeholder="Enter a number"/>
+            <br>
+            <h4>ICT</h4>
+                <input type="text" id="ict" placeholder="Enter a number"/>
+            <br>
+            <h4>PE</h4>
+                <input type="text" id="pe" placeholder="Enter a number"/>
+            <br><br>
+            <div class="calcu_button">
+                <button id="calculate_btn" py-click="general_weighted_average">Calculate GWA</button>
+            </div>
+            <br><br>
+            <div id="student_info"></div>
+            <div id="summary"></div>
+            <div id="output1"></div>
+            <div class="reset_btn">
+                <button id="reset_btn" type="button" onclick="location.reload();">Reset</button>
+            </div>
+            <script type="py" src="main.py"></script>
+        </div>
+    </body>
+</html>
